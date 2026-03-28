@@ -140,7 +140,7 @@ PRE-1600 produces slightly more uniform statistical output than SHA-3 across mos
 
 ```bash
 # Hash
-python3 -c "from pre1600_v2 import pre1600_hash; print(pre1600_hash(b'hello').hex())"
+python3 -c "from pre1600_v2 import pre1600; print(pre1600(b'hello').hex())"
 
 # AEAD encrypt/decrypt
 python3 -c "
